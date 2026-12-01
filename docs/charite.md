@@ -76,7 +76,7 @@ nextflow run nf-core/demo -profile test,charite --outdir results/demo-test
 
 For the sake of simplicity, this documentation will assume usage of nf-core pipelines. To use this config with a custom Nextflow workflow, see the following links for more info:
 - [Using nf-core/configs outside nf-core](https://nf-co.re/docs/developing/institutional-profiles/outside-nf-core)
-- [Create a Pipeline with nf-core CLI](https://nf-co.re/docs/nf-core-tools/cli/pipelines/create) (nf-core CLI already available within [Shared Nextflow Conda Environment](#36-shared-nextflow-conda-environment))
+- [Create a Pipeline with nf-core CLI](https://nf-co.re/docs/nf-core-tools/cli/pipelines/create) (nf-core CLI already available within [Shared Nextflow Conda Environment](#35-shared-nextflow-conda-environment))
 
 ## 2. Requesting Charité HPC Access
 
